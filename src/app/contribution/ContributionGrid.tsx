@@ -8,6 +8,14 @@ import SectionReveal from "@/components/common/SectionReveal"
 
 const CONTRIBUTIONS = [
   {
+    title: "Team1 x Thammasat",
+    year: "October 2026",
+    role: "Organizer",
+    tags: ["Avalanche"],
+    image: "/contribution/Team1-Thammasat.png",
+    href: "https://x.com/Acrepedia/status/2114000987405094950?s=20",
+  },
+  {
     title: "Team1 x KU: Introduction to Blockchain",
     year: "October 2026",
     role: "Event Lead",
