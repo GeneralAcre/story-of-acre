@@ -69,10 +69,10 @@ export default function WrappedPopup() {
                 ✦ New · 2026
               </p>
               <p className="mt-1.5 font-heading text-xl font-bold leading-tight text-white">
-                My 2026, Wrapped
+                My 2026, in photos
               </p>
               <p className="mt-1 text-xs leading-relaxed text-white/60">
-                11 projects, 6 hackathons, a year on-chain — in 60 seconds.
+                A whole year, month by month — every build, event, and merch drop.
               </p>
               <span className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 font-mono text-[10px] font-bold uppercase tracking-widest text-black transition-transform hover:scale-105">
                 View it <ArrowUpRight className="size-3.5" />

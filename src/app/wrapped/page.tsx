@@ -1,11 +1,11 @@
-import WrappedStory from "./WrappedStory"
+import WrappedJournal from "./WrappedJournal"
 
 export const metadata = {
   title: "Acre Wrapped 2026",
   description:
-    "Acre's 2026, Spotify-Wrapped style: 11 projects, 6 hackathons, 10 events, and a relentless year on-chain.",
+    "Acre's 2026 in photos — every build, event, and merch drop, month by month.",
 }
 
 export default function WrappedPage() {
-  return <WrappedStory />
+  return <WrappedJournal />
 }
